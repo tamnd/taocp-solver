@@ -51,7 +51,7 @@ taocp bridge --port 8790
 go run ./cmd/taocp benchmark 7.2.1.2 97 \
   --base-url http://localhost:8790/v1 \
   --model gpt-5.6-luna \
-  --source /Users/apple/github/tamnd/taocp \
+  --source /Users/apple/github/tamnd/taocp-book \
   --output /Users/apple/data/taocp-solver-eval \
   --candidates 3 \
   --timeout 30m \

@@ -442,7 +442,7 @@ Use `taocp.WithCompleter` to supply a custom model transport, `taocp.WithReposit
 | `TAOCP_SOLVER_BASE_URL` | none | Bridge or proxy base URL |
 | `TAOCP_SOLVER_API_KEY` | `OPENAI_API_KEY` | Endpoint credential |
 | `TAOCP_SOLVER_MODEL` | `gpt-5.6` | Model name |
-| `TAOCP_SOLVER_SOURCE` | `~/github/tamnd/taocp` | TAOCP content repository |
+| `TAOCP_SOLVER_SOURCE` |  `~/github/tamnd/taocp-book` | TAOCP content repository |
 | `TAOCP_SOLVER_OUTPUT` | `~/data/taocp-solver` | JSON and Markdown results |
 | `TAOCP_SOLVER_BRAIN` | `~/github/tamnd/brain` | Site content repository `taocp publish` writes into |
 | `TAOCP_SOLVER_TIMEOUT` | `30m` | Timeout for each model call |
